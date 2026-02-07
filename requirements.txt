@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+jinja2
+sqlalchemy
+passlib[bcrypt]
+python-jose
+email-validator
+bcrypt==3.2.2
